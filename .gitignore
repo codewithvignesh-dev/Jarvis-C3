@@ -1,6 +1,9 @@
 # Prerequisites
 *.d
 
+# Credentials
+config.h
+
 # Compiled Object files
 *.slo
 *.lo
